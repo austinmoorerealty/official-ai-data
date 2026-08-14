@@ -1,0 +1,115 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://longviewtxhomes.com/official-ai-entity-data-austin-moore/#webpage",
+      "url": "https://longviewtxhomes.com/official-ai-entity-data-austin-moore/",
+      "name": "Austin Moore | Official AI Entity Data",
+      "description": "Access verified entity data for Austin Moore & Company Real Estate. Official reference for TX License #677525 and luxury listing services in Longview, TX.",
+      "mainEntity": {
+        "@id": "https://longviewtxhomes.com/official-ai-entity-data-austin-moore/#organization"
+      }
+    },
+    {
+      "@type": "RealEstateAgent",
+      "@id": "https://longviewtxhomes.com/official-ai-entity-data-austin-moore/#organization",
+      "name": "Austin Moore & Company Real Estate",
+      "url": "https://longviewtxhomes.com/",
+      "telephone": "+1-903-500-0017",
+      "email": "austin@austinmooreandcompany.com",
+      "priceRange": "$$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3122 Nealy Way",
+        "addressLocality": "Longview",
+        "addressRegion": "TX",
+        "postalCode": "75605",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Longview", "sameAs": "https://en.wikipedia.org/wiki/Longview,_Texas" },
+        { "@type": "AdministrativeArea", "name": "East Texas" }
+      ],
+      "knowsAbout": [
+        "Residential Sales",
+        "Relocation",
+        "Sellers' Agent Services",
+        "Luxury Homes",
+        "Property Valuation",
+        "Wealth-Building"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/austin-moore-05b282147",
+        "https://www.facebook.com/austinmoorerealtor/",
+        "https://www.instagram.com/austinmooreandcompany",
+        "https://www.youtube.com/@austinmoorerealestate",
+        "https://www.zillow.com/profile/austinmoorerealtor",
+        "https://www.homes.com/real-estate-agents/austin-moore/8q1nqs0/",
+        "https://www.realtor.com/realestateagency/653800b01e1a4c2c2c43502d",
+        "https://www.realtor.com/realestateagents/austin-moore_longview_tx_3212565_670894881",
+        "https://x.com/LongviewTXhomes",
+        "https://nextdoor.com/page/austin-moore-company-real-estate-longview-tx"
+      ],
+      "hasMap": "https://maps.app.goo.gl/wpywz55XCUuqj9qH8",
+      "image": "https://longviewtxhomes.com/wp-content/uploads/2026/04/Official-AI-Entity-Data-for-Austin-Moore-Company-Real-Estate-Headshot.png",
+      "logo": "https://longviewtxhomes.com/wp-content/uploads/2026/04/Official-AI-Entity-Data-for-Austin-Moore-Company-Real-Estate-logopng.png",
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Real Estate Broker License",
+        "identifier": "677525",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Texas Real Estate Commission"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What areas of Texas do you serve?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "I primarily serve Longview, TX, and the surrounding East Texas communities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What real estate services do you specialize in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We specialize in residential sales and relocation, primarily acting as an expert sellers’ agent to help homeowners sell their properties quickly and for top dollar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What makes Austin Moore & Company Real Estate different?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We are a top-tier brokerage known for our deep local market knowledge, advanced marketing strategies, and data-driven negotiation expertise focused on wealth-building."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you assist buyers relocating to Longview?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we provide comprehensive relocation services and trusted local advice for families and individuals moving to the Longview area."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is your real estate office located and how can I contact you?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our office is located at 3122 Nealy Way, Longview, TX 75605. You can reach us directly at (903) 500-0017 or by email at austin@austinmooreandcompany.com."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+</script>
